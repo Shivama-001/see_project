@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .content-ctn {
+            height: 130vh;
+            width: 100vw;
+            background-color: #023047;
+            display: flex;
+            flex-direction: row;
+        }
+
+        .r-ctn {
+            height: 100%;
+            width: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .l-ctn {
+      padding-top: 100px;
+      height: 100%;
+      width: 50%;
+      /* border: 2px solid green; */
+    }
+
+        .R-ctn-content {
+            height: 70%;
+            padding: 35px 57px;
+            width: 96%;
+            border: 2px solid black;
+        }
+
+        .R-ctn-content h2 {
+            margin: 10px 2px;
+            font-size: 3rem;
+            font-family: sans-serif;
+            font-weight: 600;
+            letter-spacing: 1px;
+            color: #fff;
+        }
+        
+        .R-ctn-content h1::after {
+            content: "";
+            font-weight: 600;
+            color: rgb(54, 242, 245);
+            /* font-size: calc(2em - 1vw);   */
+            font-size: 4.2rem;
+
+            font-family: sans-serif;
+            animation: textmove 3s linear 1s infinite alternate;
+        }
+
+        @keyframes textmove {
+            0% { content: "P"; }
+            5% { content: "Pa"; }
+            10% { content: "Par"; }
+            15% { content: "Part"; }
+            20% { content: "Partik"; }
+            25% { content: "Partik "; }
+            30% { content: "Partik  K"; }
+            35% { content: "Partik  Ku"; }
+            40% { content: "Partik  Kum"; }
+            50% { content: "Partik  Kuma"; }
+            55% { content: "Partik  Kumar"; }
+            60% { content: "Partik  Kumar "; }
+            65% { content: "Partik  Kumar D"; }
+            70% { content: "Partik  Kumar Du"; }
+            75% { content: "Partik  Kumar Dub"; }
+            80% { content: "Partik  Kumar Dube"; }
+            100% { content: "Partik  Kumar Dubey"; }
+        }
+
+        .R-ctn-content p {
+            font-size: 1.9rem;
+            letter-spacing: 1px;
+            color: #fff;
+            margin: 60px 10px;
+            font-family: "Ubuntu", serif;
+            font-weight: 300;
+            line-height: 45px;
+        }
+        .l-ctn .L-ctn-img {
+      height: 700px;
+      width: 735px;
+      position: relative;
+      left: 70px;
+      /* border: 2px solid red; */
+      /* overflow: hidden; */
+    }
+
+    .l-ctn .L-ctn-img .L-img-div {
+      height: 437px;
+      width: 428px;
+      overflow: hidden;
+      border-radius: 50%;
+      position: absolute;
+      top: 129px;
+      left: 151px;
+      z-index: 100;
+      -webkit-box-shadow: 2px -5px 37px 3px rgba(36, 174, 202, 1);
+      -moz-box-shadow: 2px -5px 37px 3px rgba(36, 174, 202, 1);
+      box-shadow: 2px -5px 37px 3px rgba(36, 174, 202, 1);
+
+
+    }
+
+    .l-ctn .L-ctn-img .L-img-div img {
+      height: 150%;
+      width: 100%;
+    }
+
+    .l-ctn .L-ctn-img .border {
+      position: absolute;
+      border: 2px solid #00bbf9;
+      border-color: #00bbf9 2px;
+      height: 620px;
+      width: 624px;
+      top: 26px;
+      left: 49px;
+      border-radius: 50%;
+
+    }
+
+    .svg {
+      position: relative;
+      height: 100px;
+      width: 100px;
+      border-radius: 50%;
+
+      background-color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      -webkit-box-shadow: 3px 1px 42px -8px rgba(36, 174, 202, 1);
+      -moz-box-shadow: 3px 1px 42px -8px rgba(36, 174, 202, 1);
+      box-shadow: 3px 1px 42px -8px rgba(36, 174, 202, 1);
+
+
+    }
+
+    .ln-svg {
+
+      position: absolute;
+      top: 283px;
+      left: 314px;
+      animation: circlea 18s linear infinite;
+      z-index: 1;
+    }
+
+    @keyframes circlea {
+      0% {
+        /* transform: rotate(0deg)translate(-200px)rotate(0deg); */
+        transform: rotate(360deg) translate(-300px) rotate(-360deg);
+      }
+
+      100% {
+        /* transform: rotate(180deg)translate(-220)rotate(-180deg); */
+
+        transform: rotate(0deg) translate(-300px) rotate(0deg);
+      }
+    }
+
+    .ins-svg {
+      position: absolute;
+      top: 10px;
+      left: 20px;
+      position: absolute;
+      top: 283px;
+      left: 314px;
+      animation: circleb 18s linear infinite;
+      animation-delay: 4.5s;
+      z-index: 1;
+    }
+
+    @keyframes circleb {
+      0% {
+        /* transform: rotate(0deg)translate(-200px)rotate(0deg); */
+        transform: rotate(360deg) translate(-300px) rotate(-360deg);
+      }
+
+      100% {
+        /* transform: rotate(180deg)translate(-220)rotate(-180deg); */
+
+        transform: rotate(0deg) translate(-300px) rotate(0deg);
+      }
+    }
+
+    .tw-svg {
+      position: absolute;
+      top: 10px;
+      left: 20px;
+      position: absolute;
+      top: 283px;
+      left: 314px;
+      animation: circlec 18s linear infinite;
+      animation-delay: 9s;
+    }
+
+    @keyframes circlec {
+      0% {
+        /* transform: rotate(0deg)translate(-200px)rotate(0deg); */
+        transform: rotate(360deg) translate(-300px) rotate(-360deg);
+      }
+
+      100% {
+        /* transform: rotate(180deg)translate(-220)rotate(-180deg); */
+
+        transform: rotate(0deg) translate(-300px) rotate(0deg);
+      }
+    }
+
+    
+
+
+        .face-svg {
+            position: absolute;
+            top: 283px;
+            left: 314px;
+            animation: circled 18s linear infinite;
+            animation-delay: 13s;
+            z-index: 2;
+        }
+
+        @keyframes circled {
+            0% { transform: rotate(360deg) translate(-300px) rotate(-360deg); }
+            100% { transform: rotate(0deg) translate(-300px) rotate(0deg); }
+        }
+
+        .liquid-button {
+            position: relative;
+            padding: 25px 40px;
+            font-size: 40px;
+            color: #fff;
+            background-color: #00bcd4;
+            border: none;
+            cursor: pointer;
+            border-radius: 50px;
+            overflow: hidden;
+            transition: all 0.4s ease-in-out;
+            box-shadow: 0 5px 15px rgba(0, 188, 212, 0.6);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .liquid-button:hover {
+            background-color: #007a8c;
+        }
+
+        .liquid-button::before,
+        .liquid-button::after {
+            content: "";
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 300%;
+            height: 300%;
+            background: rgba(255, 255, 255, 0.3);
+            transition: all 0.7s ease;
+            border-radius: 40%;
+            z-index: 0;
+        }
+
+        .liquid-button::before {
+            background: rgba(255, 255, 255, 0.2);
+            animation: wave 3s infinite linear;
+        }
+
+        .liquid-button::after {
+            background: rgba(255, 255, 255, 0.1);
+            animation: wave-reverse 2s infinite linear;
+        }
+
+        @keyframes wave {
+            0% { transform: translate(-50%, -50%) scale(0.5); }
+            50% { transform: translate(-50%, -50%) scale(0.9); }
+            100% { transform: translate(-50%, -50%) scale(0.5); }
+        }
+
+        @keyframes wave-reverse {
+            0% { transform: translate(-50%, -50%) scale(1); }
+            50% { transform: translate(-50%, -50%) scale(1.2); }
+            100% { transform: translate(-50%, -50%) scale(1); }
+        }
+
+        .liquid-button span {
+            position: relative;
+            z-index: 1;
+        }
+
+        .bubble {
+            position: absolute;
+            bottom: 0;
+            background-color: rgba(255, 255, 255, 0.5);
+            border-radius: 50%;
+            animation: bubble-rise 4s infinite ease-in-out;
+        }
+
+        .bubble:nth-child(1) {
+            width: 10px;
+            height: 10px;
+            left: 20%;
+            animation-duration: 4s;
+        }
+
+        .bubble:nth-child(2) {
+            width: 15px;
+            height: 15px;
+            left: 35%;
+            animation-duration: 5s;
+        }
+
+        .bubble:nth-child(3) {
+            width: 20px;
+            height: 20px;
+            left: 50%;
+            animation-duration: 3.5s;
+        }
+
+        .bubble:nth-child(4) {
+            width: 12px;
+            height: 12px;
+            left: 65%;
+            animation-duration: 4.5s;
+        }
+
+        .bubble:nth-child(5) {
+            width: 12px;
+            height: 12px;
+            left: 75%;
+            animation-duration: 5.5s;
+        }
+
+        .bubble:nth-child(6) {
+            width: 12px;
+            height: 12px;
+            left: 85%;
+            animation-duration: 6.5s;
+        }
+
+        @keyframes bubble-rise {
+            0% { bottom: -20px; opacity: 0; }
+            50% { opacity: 1; }
+            100% { bottom: 100%; opacity: 0; }
+        }
+
+        .row1 {
+            margin: 10px 0 0 0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 0 20px;
+            font-size: 10px;
+        }
+
+        .row1 svg {
+            color: #fff;
+            width: 70px;
+            height: 70px;
+        }
+        @media (max-width: 1200px){
+            .R-ctn-content h1::after {
+            content: "";
+            font-weight: 600;
+            color: rgb(54, 242, 245);
+            
+            font-size: 2.5rem;
+
+           
+        }
+        }
+
+        @media (max-width: 768px) {
+            .content-ctn {
+                flex-direction: column;
+                height: auto;
+            }
+
+            .r-ctn {
+                width: 100%;
+                height: auto;
+            }
+
+            .R-ctn-content {
+                width: 90%;
+                padding: 20px;
+            }
+
+            .R-ctn-content h2 {
+                font-size: 2rem;
+            }
+
+            .R-ctn-content p {
+                font-size: 1.5rem;
+                line-height: 1.5;
+            }
+
+            .liquid-button {
+                font-size: 1.5rem;
+                padding: 15px 30px;
+            }
+
+            .row1 {
+                flex-direction: row;
+                gap: 5px;
+            }
+
+            .row1 svg {
+                width: 50px;
+                height: 50px;
+            }
+            .R-ctn-content h1::after {
+            content: "";
+            font-weight: 600;
+            color: rgb(54, 242, 245);
+            
+            font-size: 2.5rem;
+
+           
+        }
+        }
+
+        @media (max-width: 480px) {
+            .R-ctn-content h1::after {
+            content: "";
+            font-weight: 600;
+            color: rgb(54, 242, 245);
+            
+            font-size: 2rem;
+
+           
+        }
+            .R-ctn-content h2 {
+                font-size: 1.5rem;
+            }
+
+            .R-ctn-content p {
+                font-size: 1.2rem;
+            }
+
+            .liquid-button {
+                font-size: 1.2rem;
+                padding: 10px 20px;
+            }
+
+            .row1 svg {
+                width: 40px;
+                height: 40px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="content-ctn">
+        <div class="r-ctn">
+            <div class="R-ctn-content">
+                <h2>Head of department</h2>
+                <h1></h1>
+              
+                <p class="paratext2">
+                    Partik Kumar Dubey has more than 13 years experience in academics & administration. His area of interest is
+                    in Electronics Devices, Communication Engineering, and Low Power VLSI Design.
+                </p>
+                <div>
+                    <button class="liquid-button">
+                        <span>More Details</span>
+                        <div class="bubble"></div>
+                        <div class="bubble"></div>
+                        <div class="bubble"></div>
+                        <div class="bubble"></div>
+                        <div class="bubble"></div>
+                        <div class="bubble"></div>
+                    </button>
+                    <div style="margin-top: 20px;">
+                        <div class="row1">
+                            <a href="" target="_blank" class="fb">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 24 24">
+                                    <path fill="currentColor" d="M12.001 2.002c-5.522 0-9.999 4.477-9.999 9.999c0 4.99 3.656 9.126 8.437 9.879v-6.988h-2.54v-2.891h2.54V9.798c0-2.508 1.493-3.891 3.776-3.891c1.094 0 2.24.195 2.24.195v2.459h-1.264c-1.24 0-1.628.772-1.628 1.563v1.875h2.771l-.443 2.891h-2.328v6.988C18.344 21.129 22 16.992 22 12.001c0-5.522-4.477-9.999-9.999-9.999z"/>
+                                </svg>
+                            </a>
+                            <a href="" target="_blank" class="ig">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 24 24">
+                                    <path fill="currentColor" d="M20.947 8.305a6.53 6.53 0 0 0-.419-2.216a4.61 4.61 0 0 0-2.633-2.633a6.606 6.606 0 0 0-2.186-.42c-.962-.043-1.267-.055-3.709-.055s-2.755 0-3.71.055a6.606 6.606 0 0 0-2.185.42a4.607 4.607 0 0 0-2.633 2.633a6.554 6.554 0 0 0-.419 2.185c-.043.963-.056 1.268-.056 3.71s0 2.754.056 3.71c.015.748.156 1.486.419 2.187a4.61 4.61 0 0 0 2.634 2.632a6.584 6.584 0 0 0 2.185.45c.963.043 1.268.056 3.71.056s2.755 0 3.71-.056a6.59 6.59 0 0 0 2.186-.419a4.615 4.615 0 0 0 2.633-2.633c.263-.7.404-1.438.419-2.187c.043-.962.056-1.267.056-3.71c-.002-2.442-.002-2.752-.058-3.709zm-8.953 8.297c-2.554 0-4.623-2.069-4.623-4.623s2.069-4.623 4.623-4.623a4.623 4.623 0 0 1 0 9.246zm4.807-8.339a1.077 1.077 0 0 1-1.078-1.078a1.077 1.077 0 1 1 2.155 0c0 .596-.482 1.078-1.077 1.078z"/>
+                                    <circle cx="11.994" cy="11.979" r="3.003" fill="currentColor"/>
+                                </svg>
+                            </a>
+                            <a href="" target="_blank" class="git">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 24 24">
+                                    <path fill="currentColor" d="M20 3H4a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1V4a1 1 0 0 0-1-1zM8.339 18.337H5.667v-8.59h2.672v8.59zM7.003 8.574a1.548 1.548 0 1 1 0-3.096a1.548 1.548 0 0 1 0 3.096zm11.335 9.763h-2.669V14.16c0-.996-.018-2.277-1.388-2.277c-1.39 0-1.601 1.086-1.601 2.207v4.248h-2.667v-8.59h2.56v1.174h.037c.355-.675 1.227-1.387 2.524-1.387c2.704 0 3.203 1.778 3.203 4.092v4.71z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="l-ctn">
+            <div class="L-ctn-img">
+              <div class="L-img-div">
+                <img src="imghod1.jpeg" alt="">
+              </div>
+              <div class="border">
+    
+              </div>
+              <div class="ln-svg svg">
+                <svg xmlns="http://www.w3.org/2000/svg" width="70" height="70" viewBox="0 0 24 24">
+                  <path fill="currentColor" fill-rule="evenodd"
+                    d="M5 1.25a2.75 2.75 0 1 0 0 5.5a2.75 2.75 0 0 0 0-5.5ZM3.75 4a1.25 1.25 0 1 1 2.5 0a1.25 1.25 0 0 1-2.5 0Zm-1.5 4A.75.75 0 0 1 3 7.25h4a.75.75 0 0 1 .75.75v13a.75.75 0 0 1-.75.75H3a.75.75 0 0 1-.75-.75V8Zm1.5.75v11.5h2.5V8.75h-2.5ZM9.25 8a.75.75 0 0 1 .75-.75h4a.75.75 0 0 1 .75.75v.434l.435-.187a7.792 7.792 0 0 1 2.358-.595C20.318 7.4 22.75 9.58 22.75 12.38V21a.75.75 0 0 1-.75.75h-4a.75.75 0 0 1-.75-.75v-7a1.25 1.25 0 0 0-2.5 0v7a.75.75 0 0 1-.75.75h-4a.75.75 0 0 1-.75-.75V8Zm1.5.75v11.5h2.5V14a2.75 2.75 0 1 1 5.5 0v6.25h2.5v-7.87c0-1.904-1.661-3.408-3.57-3.234a6.31 6.31 0 0 0-1.904.48l-1.48.635a.75.75 0 0 1-1.046-.69V8.75h-2.5Z"
+                    clip-rule="evenodd" />
+                </svg>
+              </div>
+              <div class="ins-svg svg">
+                <svg xmlns="http://www.w3.org/2000/svg" width="70" height="70" viewBox="0 0 24 24">
+                  <path fill="currentColor" d="M16 7a1 1 0 1 1 2 0a1 1 0 0 1-2 0Z" />
+                  <path fill="currentColor" fill-rule="evenodd"
+                    d="M12 7.25a4.75 4.75 0 1 0 0 9.5a4.75 4.75 0 0 0 0-9.5ZM8.75 12a3.25 3.25 0 1 1 6.5 0a3.25 3.25 0 0 1-6.5 0Z"
+                    clip-rule="evenodd" />
+                  <path fill="currentColor" fill-rule="evenodd"
+                    d="M17.258 2.833a47.721 47.721 0 0 0-10.516 0c-2.012.225-3.637 1.81-3.873 3.832a45.922 45.922 0 0 0 0 10.67c.236 2.022 1.86 3.607 3.873 3.832a47.77 47.77 0 0 0 10.516 0c2.012-.225 3.637-1.81 3.873-3.832a45.914 45.914 0 0 0 0-10.67c-.236-2.022-1.86-3.607-3.873-3.832Zm-10.35 1.49a46.22 46.22 0 0 1 10.184 0c1.33.15 2.395 1.199 2.55 2.517a44.421 44.421 0 0 1 0 10.32a2.89 2.89 0 0 1-2.55 2.516a46.217 46.217 0 0 1-10.184 0a2.89 2.89 0 0 1-2.55-2.516a44.421 44.421 0 0 1 0-10.32a2.89 2.89 0 0 1 2.55-2.516Z"
+                    clip-rule="evenodd" />
+                </svg>
+              </div>
+              <div class="tw-svg svg">
+                <svg xmlns="http://www.w3.org/2000/svg" width="70" height="70" viewBox="0 0 24 24">
+                  <path fill="currentColor"
+                    d="M19.633 7.997c.013.175.013.349.013.523c0 5.325-4.053 11.461-11.46 11.461c-2.282 0-4.402-.661-6.186-1.809c.324.037.636.05.973.05a8.07 8.07 0 0 0 5.001-1.721a4.036 4.036 0 0 1-3.767-2.793c.249.037.499.062.761.062c.361 0 .724-.05 1.061-.137a4.027 4.027 0 0 1-3.23-3.953v-.05c.537.299 1.16.486 1.82.511a4.022 4.022 0 0 1-1.796-3.354c0-.748.199-1.434.548-2.032a11.457 11.457 0 0 0 8.306 4.215c-.062-.3-.1-.611-.1-.923a4.026 4.026 0 0 1 4.028-4.028c1.16 0 2.207.486 2.943 1.272a7.957 7.957 0 0 0 2.556-.973a4.02 4.02 0 0 1-1.771 2.22a8.073 8.073 0 0 0 2.319-.624a8.645 8.645 0 0 1-2.019 2.083z" />
+                </svg>
+              </div>
+              <div class="face-svg svg">
+                <svg xmlns="http://www.w3.org/2000/svg" width="70" height="70" viewBox="0 0 24 24">
+                  <path fill="currentColor"
+                    d="M20.26 7.8a4.82 4.82 0 0 0-3.93-2.44a3.91 3.91 0 0 0-2.54 1.09a10.58 10.58 0 0 0-1.52 1.71a11 11 0 0 0-1.63-1.72a4.39 4.39 0 0 0-2.88-1.08A5 5 0 0 0 3.7 8A11.49 11.49 0 0 0 2 14a7 7 0 0 0 .18 1.64A4.44 4.44 0 0 0 2.71 17a3.23 3.23 0 0 0 3 1.6c1.25 0 2.19-.56 3.3-2a26.4 26.4 0 0 0 2.21-3.6l.63-1.12c.06-.09.11-.18.16-.27l.15.25l1.79 3A14.77 14.77 0 0 0 16 17.63a3.38 3.38 0 0 0 2.55 1a3 3 0 0 0 2.54-1.23a2.2 2.2 0 0 0 .18-.28a4.1 4.1 0 0 0 .31-.63l.12-.35A6.53 6.53 0 0 0 22 15a9 9 0 0 0 0-1a11.15 11.15 0 0 0-1.74-6.2zm-10.12 3.56c-.64 1-1.57 2.51-2.37 3.61c-1 1.37-1.51 1.51-2.07 1.51a1.29 1.29 0 0 1-1.15-.66a3.3 3.3 0 0 1-.39-1.7A9.74 9.74 0 0 1 5.54 9a2.8 2.8 0 0 1 2.19-1.47A3 3 0 0 1 10 8.74a14.07 14.07 0 0 1 1 1.31zm8.42 5.12c-.48 0-.85-.19-1.38-.83A34.87 34.87 0 0 1 14.82 12l-.52-.86c-.36-.61-.71-1.16-1-1.65a2.46 2.46 0 0 1 .17-.27c.94-1.39 1.77-2.17 2.8-2.17a3.12 3.12 0 0 1 2.49 1.66a10.17 10.17 0 0 1 1.37 5.34c-.04 1.31-.34 2.43-1.57 2.43z" />
+                </svg>
+              </div>
+    
+            </div>
+    
+          </div>
+    </div>
+</body>
+</html>

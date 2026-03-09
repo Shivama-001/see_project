@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>student calo</title>
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Edu+AU+VIC+WA+NT+Arrows:wght@400..700&family=Edu+AU+VIC+WA+NT+Pre:wght@400..700&family=Hind+Siliguri:wght@300;400;500;600;700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Manrope:wght@200..800&family=Orbitron:wght@400..900&family=PT+Sans+Narrow:wght@400;700&family=Permanent+Marker&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Protest+Revolution&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Spicy+Rice&display=swap"
+        rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .container-session {
+            min-height: 100vh;
+            width: 100%;
+            background-color: azure;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .header-content {
+            width: 90%;
+            max-width: 1200px;
+            text-align: center;
+            margin: 50px auto 30px;
+        }
+
+        .header-content h1 {
+            font-size: clamp(2.5rem, 5vw, 8rem);
+            font-family: 'Roboto Condensed', sans-serif;
+            color: #0d1c40;
+            margin-bottom: 20px;
+        }
+
+        .header-content p {
+            font-size: clamp(1rem, 1.2vw, 1.5rem);
+            font-family: 'Roboto Condensed', sans-serif;
+            color: #192a51;
+            line-height: 1.5;
+        }
+
+        .grid-container {
+            width: 100%;
+            max-width: 1600px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            padding: 20px;
+        }
+
+        .student-card {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .student-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .img-container {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 2px solid #111;
+            margin-bottom: 15px;
+        }
+
+        .img-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .student-info {
+            text-align: center;
+        }
+
+        .student-info h2 {
+            font-size: clamp(1.2rem, 1.5vw, 1.75rem);
+            font-family: 'Roboto Condensed', sans-serif;
+            color: #000;
+            margin-bottom: 5px;
+        }
+
+        .student-info h3 {
+            font-size: clamp(0.9rem, 1.2vw, 1.25rem);
+            font-family: 'Roboto Condensed', sans-serif;
+            color: #333333b0;
+        }
+
+        @media (max-width: 768px) {
+            .container-session {
+                padding: 10px;
+            }
+            
+            .grid-container {
+                gap: 20px;
+                padding: 10px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .header-content {
+                width: 95%;
+                margin: 30px auto 20px;
+            }
+            
+            .student-card {
+                padding: 15px;
+            }
+            
+            .img-container {
+                width: 100px;
+                height: 100px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container-session">
+        <div class="header-content">
+            <h1>Student catalogue</h1>
+            <!-- <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aliquid quaerat deleniti nobis, ipsa quibusdam vel deserunt commodi. Perferendis, quisquam mollitia?Lorem ipsum dolor sit amet consectetur adipisicing elit. Nesciunt, fugit.</p>
+         -->
+        
+        </div>
+
+        <div class="grid-container">
+            <!-- Repeat this structure for each student -->
+            <div class="student-card">
+                <div class="img-container">
+                    <img src="abhishek.jpg" alt="Student">
+                </div>
+                <div class="student-info">
+                    <h2>Abhishek Kumar</h2>
+                    <h3>Roll-no 2302310310001</h3>
+                </div>
+            </div>
+            <div class="student-card">
+                <div class="img-container">
+                    <img src="tyaji.jpeg" alt="Student">
+                </div>
+                <div class="student-info">
+                    <h2>Aryan Tyaji</h2>
+                    <h3>Roll-no 2302310100026</h3>
+                </div>
+            </div>
+
+            <!-- Add more student cards here -->
+            <!-- Copy the student-card div structure and update image src, name and roll number for each student -->
+            
+            <!-- Example of additional student -->
+            <div class="student-card">
+                <div class="img-container">
+                    <img src="vecteezy_young-student-wearing-educational-cap-isolated_45151350.png" alt="Student">
+                </div>
+                <div class="student-info">
+                    <h2>Adiba</h2>
+                    <h3>Roll-no 2302310310002</h3>
+                </div>
+            </div>
+            <div class="student-card">
+                <div class="img-container">
+                    <img src="aditiyaimg.jpg" alt="Student">
+                </div>
+                <div class="student-info">
+                    <h2>Aditya Tyagi</h2>
+                    <h3>Roll-no 2302310310004</h3>
+                </div>
+            </div>
+            <div class="student-card">
+                <div class="img-container">
+                    <img src="aksitimg.jpg" alt="Student">
+                </div>
+                <div class="student-info">
+                    <h2>Akshat Kumar</h2>
+                    <h3>Roll-no 2302310310005</h3>
+                </div>
+            </div>
+            <div class="student-card">
+                <div class="img-container">
+                    <img src="aksitimg.jpg" alt="Student">
+                </div>
+                <div class="student-info">
+                    <h2>Akshit Tyagi</h2>
+                    <h3>Roll-no 2302310310006</h3>
+                </div>
+            </div>
+            <div class="student-card">
+                <div class="img-container">
+                    <img src="amesshaimg.jpg" alt="Student">
+                </div>
+                <div class="student-info">
+                    <h2>Amisha Sharma</h2>
+                    <h3>Roll-no 2302310310007</h3>
+                </div>
+            </div>
+            <div class="student-card">
+                <div class="img-container">
+                    <img src="ankitimg.jpg" alt="Student">
+                </div>
+                <div class="student-info">
+                    <h2>ankit kumar</h2>
+                    <h3>Roll-no 2302310310008</h3>
+                </div>
+            </div>
+            <div class="student-card">
+                <div class="img-container">
+                    <img src="anuuimg.jpg" alt="Student">
+                </div>
+                <div class="student-info">
+                    <h2> Anuu Giri</h2>
+                    <h3>Roll-no 2302310310009</h3>
+                </div>
+            </div>
+            <div class="student-card">
+                <div class="img-container">
+                    <img src="vecteezy_young-student-wearing-educational-cap-isolated_45151350.png" alt="Student">
+                </div>
+                <div class="student-info">
+                    <h2>Anuj Kumar</h2>
+                    <h3>Roll-no 2302310310010</h3>
+                </div>
+            </div>
+            <div class="student-card">
+                <div class="img-container">
+                    <img src="anpum.jpeg" alt="Student">
+                </div>
+                <div class="student-info">
+                    <h2>Anupam</h2>
+                    <h3>Roll-no 2302310310011</h3>
+                </div>
+            </div>
+            <div class="student-card">
+                <div class="img-container">
+                    <img src="vecteezy_young-student-wearing-educational-cap-isolated_45151350.png" alt="Student">
+                </div>
+                <div class="student-info">
+                    <h2>Arti Jha</h2>
+                    <h3>Roll-no 2302310310012</h3>
+                </div>
+            </div>
+            <div class="student-card">
+                <div class="img-container">
+                    <img src="vecteezy_young-student-wearing-educational-cap-isolated_45151350.png" alt="Student">
+                </div>
+                <div class="student-info">
+                    <h2>Deepanshu Sharma</h2>
+                    <h3>Roll-no 2302310310013</h3>
+                </div>
+            </div>
+            <div class="student-card">
+                <div class="img-container">
+                    <img src="dollyimg.jpg" alt="Student">
+                </div>
+                <div class="student-info">
+                    <h2>Dolly</h2>
+                    <h3>Roll-no 2302310310014</h3>
+                </div>
+            </div>
+            <div class="student-card">
+                <div class="img-container">
+                    <img src="vecteezy_young-student-wearing-educational-cap-isolated_45151350.png" alt="Student">
+                </div>
+                <div class="student-info">
+                    <h2>Gaurav</h2>
+                    <h3>Roll-no 2302310310015</h3>
+                </div>
+            </div>
+            <div class="student-card">
+                <div class="img-container">
+                    <img src="vecteezy_young-student-wearing-educational-cap-isolated_45151350.png" alt="Student">
+                </div>
+                <div class="student-info">
+                    <h2>Harsh</h2>
+                    <h3>Roll-no 2302310310017</h3>
+                </div>
+            </div>
+            <div class="student-card">
+                <div class="img-container">
+                    <img src="vecteezy_young-student-wearing-educational-cap-isolated_45151350.png" alt="Student">
+                </div>
+                <div class="student-info">
+                    <h2>Harash Tomar</h2>
+                    <h3>Roll-no 2302310310018</h3>
+                </div>
+            </div>
+            <div class="student-card">
+                <div class="img-container">
+                    <img src="murariimg.jpg" alt="Student">
+                </div>
+                <div class="student-info">
+                    <h2>Krishan Murari </h2>
+                    <h3>Roll-no 2302310310020</h3>
+                </div>
+            </div>
+            <div class="student-card">
+                <div class="img-container">
+                    <img src="vecteezy_young-student-wearing-educational-cap-isolated_45151350.png" alt="Student">
+                </div>
+                <div class="student-info">
+                    <h2>Lakshay Kumar</h2>
+                    <h3>Roll-no 2302310310021</h3>
+                </div>
+            </div>
+            <div class="student-card">
+                <div class="img-container">
+                    <img src="manoj.jpeg" alt="Student">
+                </div>
+                <div class="student-info">
+                    <h2>Manoj Kumar</h2>
+                    <h3>Roll-no 2302310310023</h3>
+                </div>
+            </div>
+            <div class="student-card">
+                <div class="img-container">
+                    <img src="vecteezy_young-student-wearing-educational-cap-isolated_45151350.png" alt="Student">
+                </div>
+                <div class="student-info">
+                    <h2>Mukul Kumar</h2>
+                    <h3>Roll-no 2302310310024</h3>
+                </div>
+            </div>
+            <div class="student-card">
+                <div class="img-container">
+                    <img src="muskanimg.jpg" alt="Student">
+                </div>
+                <div class="student-info">
+                    <h2>Muskan</h2>
+                    <h3>Roll-no 2302310310025</h3>
+                </div>
+            </div>
+            <div class="student-card">
+                <div class="img-container">
+                    <img src="vecteezy_young-student-wearing-educational-cap-isolated_45151350.png" alt="Student">
+                </div>
+                <div class="student-info">
+                    <h2>Naveen Karan</h2>
+                    <h3>Roll-no 2302310310026</h3>
+                </div>
+            </div>
+            <div class="student-card">
+                <div class="img-container">
+                    <img src="neha.jpeg" alt="Student">
+                </div>
+                <div class="student-info">
+                    <h2>Neha Kaushik</h2>
+                    <h3>Roll-no 2302310310027</h3>
+                </div>
+            </div>
+            <div class="student-card">
+                <div class="img-container">
+                    <img src="vecteezy_young-student-wearing-educational-cap-isolated_45151350.png" alt="Student">
+                </div>
+                <div class="student-info">
+                    <h2>Nitish Dangi</h2>
+                    <h3>Roll-no 2302310310028</h3>
+                </div>
+            </div>
+            <div class="student-card">
+                <div class="img-container">
+                    <img src="unknown1.jpg" alt="Student">
+                </div>
+                <div class="student-info">
+                    <h2>Prashant </h2>
+                    <h3>Roll-no 2302310310029</h3>
+                </div>
+            </div>
+            <div class="student-card">
+                <div class="img-container">
+                    <img src="sachinimg.jpg" alt="Student">
+                </div>
+                <div class="student-info">
+                    <h2>Sachin Nishad</h2>
+                    <h3>Roll-no 2302310310030</h3>
+                </div>
+            </div>
+            <div class="student-card">
+                <div class="img-container">
+                    <img src="salmanimg.jpg" alt="Student">
+                </div>
+                <div class="student-info">
+                    <h2>Salman Ahmad</h2>
+                    <h3>Roll-no 2302310310031</h3>
+                </div>
+            </div>
+            <div class="student-card">
+                <div class="img-container">
+                    <img src="sharukh.jpeg" alt="Student">
+                </div>
+                <div class="student-info">
+                    <h2>Sharukh Khan</h2>
+                    <h3>Roll-no 2302310310033</h3>
+                </div>
+            </div>
+            <div class="student-card">
+                <div class="img-container">
+                    <img src="shiv.jpeg" alt="Student">
+                </div>
+                <div class="student-info">
+                    <h2>Shiv Kaudinya</h2>
+                    <h3>Roll-no 2302310310034</h3>
+                </div>
+            </div>
+            <div class="student-card">
+                <div class="img-container">
+                    <img src="shiv-kumar.jpeg" alt="Student">
+                </div>
+                <div class="student-info">
+                    <h2>Shiv Kumar</h2>
+                    <h3>Roll-no 2302310310035</h3>
+                </div>
+            </div>
+            <div class="student-card">
+                <div class="img-container">
+                    <img src="shivam img.jpg" alt="Student">
+                </div>
+                <div class="student-info">
+                    <h2>Shivam </h2>
+                    <h3>Roll-no 2302310310036</h3>
+                </div>
+            </div>
+            <div class="student-card">
+                <div class="img-container">
+                    <img src="shivamimg2.png" alt="Student">
+                </div>
+                <div class="student-info">
+                    <h2>Shivam Kumar</h2>
+                    <h3>Roll-no 2302310310037</h3>
+                </div>
+            </div>
+            <div class="student-card">
+                <div class="img-container">
+                    <img src="vecteezy_young-student-wearing-educational-cap-isolated_45151350.png" alt="Student">
+                </div>
+                <div class="student-info">
+                    <h2>Sumit Kumar Yadav</h2>
+                    <h3>Roll-no 2302310310038</h3>
+                </div>
+            </div>
+            <div class="student-card">
+                <div class="img-container">
+                    <img src="" alt="Student">
+                </div>
+                <div class="student-info">
+                    <h2>Tanmay Vats</h2>
+                    <h3>Roll-no 2302310310039</h3>
+                </div>
+            </div>
+            <div class="student-card">
+                <div class="img-container">
+                    <img src="manoj.jpeg" alt="Student">
+                </div>
+                <div class="student-info">
+                    <h2>Ujjwal Tyaji</h2>
+                    <h3>Roll-no 2302310310040</h3>
+                </div>
+            </div>
+            <div class="student-card">
+                <div class="img-container">
+                    <img src="manoj.jpeg" alt="Student">
+                </div>
+                <div class="student-info">
+                    <h2>Vaibhav Pal</h2>
+                    <h3>Roll-no 2302310310041</h3>
+                </div>
+            </div>
+            <div class="student-card">
+                <div class="img-container">
+                    <img src="manoj.jpeg" alt="Student">
+                </div>
+                <div class="student-info">
+                    <h2>Vansh Kumar</h2>
+                    <h3>Roll-no 2302310310042</h3>
+                </div>
+            </div>
+            <div class="student-card">
+                <div class="img-container">
+                    <img src="manoj.jpeg" alt="Student">
+                </div>
+                <div class="student-info">
+                    <h2>Vansh Sharma</h2>
+                    <h3>Roll-no 2302310310043</h3>
+                </div>
+            </div>
+            <div class="student-card">
+                <div class="img-container">
+                    <img src="manoj.jpeg" alt="Student">
+                </div>
+                <div class="student-info">
+                    <h2>Vikash</h2>
+                    <h3>Roll-no 2302310310044</h3>
+                </div>
+            </div>
+            <div class="student-card">
+                <div class="img-container">
+                    <img src="manoj.jpeg" alt="Student">
+                </div>
+                <div class="student-info">
+                    <h2>Vivek Raj</h2>
+                    <h3>Roll-no 2302310310045</h3>
+                </div>
+            </div>
+            
+            <div class="student-card">
+                <div class="img-container">
+                    <img src="yeshimg.jpg" alt="Student">
+                </div>
+                <div class="student-info">
+                    <h2>Yashraj Bharti</h2>
+                    <h3>Roll-no 2302310310046</h3>
+                </div>
+            </div>
+            
+            
+
+            
+        </div>
+    </div>
+</body>
+
+</html>
